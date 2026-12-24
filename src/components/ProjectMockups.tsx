@@ -126,7 +126,7 @@ export function ProjectMockup({
         <div className="flex items-center justify-between border-b border-white/[0.06] pb-2">
           <div className="flex items-center gap-2 text-[11px] text-[#A1A1AA]">
             <Terminal className="h-3.5 w-3.5 text-[#FF5500]" />
-            <span>vault_cli.py — Fernet AES-128</span>
+            <span>Healthcare </span>
           </div>
           <span className="inline-flex items-center gap-1 rounded-full border border-[#FF5500]/30 bg-[#FF5500]/10 px-2 py-0.5 text-[10px] text-[#FF8547]">
             <Lock className="h-2.5 w-2.5" />
@@ -146,11 +146,11 @@ export function ProjectMockup({
           <div className="rounded-xl border border-[#262626] bg-[#141414] p-2.5 text-[10px]">
             <div className="flex justify-between text-[#A1A1AA]">
               <span>github.com</span>
-              <span className="text-white">gAAAAABm...x9K=</span>
+              <span className="text-white">Patient Data secure</span>
             </div>
             <div className="mt-1.5 flex justify-between text-[#A1A1AA]">
               <span>mysql_local</span>
-              <span className="text-white">gAAAAABm...q2P=</span>
+              <span className="text-white">Patient Records</span>
             </div>
           </div>
         </div>
